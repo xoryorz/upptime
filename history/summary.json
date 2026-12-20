@@ -4,16 +4,16 @@
     "url": "https://www.designswan.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.designswan.com.ico",
     "slug": "design-swan",
-    "status": "down",
+    "status": "up",
     "uptime": "99.61%",
-    "uptimeDay": "82.51%",
-    "uptimeWeek": "97.50%",
-    "uptimeMonth": "96.51%",
-    "uptimeYear": "97.67%",
+    "uptimeDay": "77.86%",
+    "uptimeWeek": "96.84%",
+    "uptimeMonth": "96.36%",
+    "uptimeYear": "97.65%",
     "time": 486,
-    "timeDay": 495,
-    "timeWeek": 597,
-    "timeMonth": 614,
+    "timeDay": 506,
+    "timeWeek": 593,
+    "timeMonth": 612,
     "timeYear": 486,
     "dailyMinutesDown": {
       "2026-07-05": 121,
@@ -82,7 +82,7 @@
       "2026-11-28": 315,
       "2026-12-05": 360,
       "2026-12-19": 252,
-      "2026-12-20": 0
+      "2026-12-20": 67
     }
   },
   {
@@ -97,10 +97,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 235,
-    "timeDay": 278,
-    "timeWeek": 197,
-    "timeMonth": 191,
-    "timeYear": 246,
+    "timeDay": 207,
+    "timeWeek": 189,
+    "timeMonth": 189,
+    "timeYear": 245,
     "dailyMinutesDown": {
       "2026-08-16": 32
     }
@@ -115,11 +115,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "62.40%",
+    "uptimeYear": "62.41%",
     "time": 194,
-    "timeDay": 340,
-    "timeWeek": 299,
-    "timeMonth": 242,
+    "timeDay": 265,
+    "timeWeek": 285,
+    "timeMonth": 240,
     "timeYear": 195,
     "dailyMinutesDown": {
       "2026-05-06": 245,
