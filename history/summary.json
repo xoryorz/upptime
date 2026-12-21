@@ -6,14 +6,14 @@
     "slug": "design-swan",
     "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "63.35%",
+    "uptimeDay": "79.20%",
     "uptimeWeek": "93.87%",
     "uptimeMonth": "95.68%",
     "uptimeYear": "97.62%",
     "time": 486,
-    "timeDay": 486,
-    "timeWeek": 564,
-    "timeMonth": 598,
+    "timeDay": 616,
+    "timeWeek": 593,
+    "timeMonth": 599,
     "timeYear": 486,
     "dailyMinutesDown": {
       "2026-07-07": 77,
@@ -96,10 +96,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 235,
-    "timeDay": 135,
-    "timeWeek": 182,
+    "timeDay": 279,
+    "timeWeek": 194,
     "timeMonth": 185,
-    "timeYear": 245,
+    "timeYear": 246,
     "dailyMinutesDown": {
       "2026-08-16": 32
     }
@@ -110,14 +110,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.1or9.com.ico",
     "slug": "1-or-9",
     "status": "up",
-    "uptime": "88.91%",
+    "uptime": "88.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "62.57%",
-    "time": 194,
-    "timeDay": 190,
-    "timeWeek": 282,
+    "uptimeYear": "62.72%",
+    "time": 195,
+    "timeDay": 312,
+    "timeWeek": 285,
     "timeMonth": 238,
     "timeYear": 195,
     "dailyMinutesDown": {
@@ -257,7 +257,6 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
       "2026-08-16": 158
     }
   }
