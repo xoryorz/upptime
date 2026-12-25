@@ -11,9 +11,9 @@
     "uptimeMonth": "95.11%",
     "uptimeYear": "97.59%",
     "time": 486,
-    "timeDay": 632,
-    "timeWeek": 554,
-    "timeMonth": 593,
+    "timeDay": 576,
+    "timeWeek": 557,
+    "timeMonth": 595,
     "timeYear": 486,
     "dailyMinutesDown": {
       "2026-07-08": 229,
@@ -97,9 +97,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 235,
-    "timeDay": 158,
-    "timeWeek": 189,
-    "timeMonth": 184,
+    "timeDay": 125,
+    "timeWeek": 193,
+    "timeMonth": 186,
     "timeYear": 245,
     "dailyMinutesDown": {
       "2026-08-16": 32
@@ -111,16 +111,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.1or9.com.ico",
     "slug": "1-or-9",
     "status": "up",
-    "uptime": "88.93%",
+    "uptime": "88.94%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "63.55%",
-    "time": 195,
-    "timeDay": 249,
-    "timeWeek": 258,
-    "timeMonth": 242,
-    "timeYear": 196,
+    "uptimeYear": "63.82%",
+    "time": 194,
+    "timeDay": 220,
+    "timeWeek": 262,
+    "timeMonth": 245,
+    "timeYear": 197,
     "dailyMinutesDown": {
       "2026-05-06": 245,
       "2026-05-05": 1440,
@@ -254,7 +254,6 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
       "2026-08-16": 158
     }
   }
